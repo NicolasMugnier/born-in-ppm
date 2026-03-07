@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Born in PPM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Born in PPM</h1>
+    <p class="subtitle">What was the atmospheric CO₂ concentration when you were born?</p>
+
+    <div class="card">
+      <label for="year-select">Select your birth year</label>
+      <select id="year-select">
+        <option value="" disabled selected>-- year --</option>
+      </select>
+
+      <div id="result" class="result hidden">
+        <span id="ppm-value" class="ppm">...</span>
+        <span class="unit">ppm</span>
+      </div>
+    </div>
+
+    <footer>
+      <p id="citation"></p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
